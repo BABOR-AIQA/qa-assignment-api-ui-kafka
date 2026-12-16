@@ -1,0 +1,3 @@
+npm install
+$env:GOREST_TOKEN = "<your-gorest-token>"
+npm test
